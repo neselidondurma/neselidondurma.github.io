@@ -3,6 +3,7 @@ layout: post
 title: "A Year I Could Not Have Predicted: From Self-Doubt to Tokyo"
 date: 2026-12-31 19:00:00 +0900
 description: "My first full year of PhD research, from Tübingen and Barcelona to Tokyo."
+permalink: /2026-reflection/
 ---
 
 *December 31, 2026 · Tokyo, Japan*
@@ -23,6 +24,11 @@ With Paula's support and the remarkable patience of my co-authors (they had to e
 
 Then came [ICASSP 2026](https://2026.ieeeicassp.org/) in Barcelona.
 
+<figure>
+  <img src="../icassp-barcelona.webp" alt="At ICASSP 2026 in Barcelona" width="720" loading="lazy">
+  <figcaption>May 2026 · My first scientific conference, ICASSP in Barcelona.</figcaption>
+</figure>
+
 Despite having no paper to present, my supervisor, [Kerstin Ritter](https://www.hertie.ai/machine-learning/team/members/kerstin-ritter), supported me in attending the conference to get to know the research community. Coming from biomedical research, I just knew journal publications and was yet to discover what a conference of this scale looked like.
 
 After spending the first day thoroughly lost, I decided to prepare a rather ambitious, minute-by-minute schedule of the sessions and posters I wanted to attend.
@@ -34,6 +40,11 @@ It was at one of those posters that I met [Alkis](https://koudounasalkis.github.
 One thing I have come to appreciate about conferences is how naturally meaningful connections can form around a poster or waiting in line for lunch... Industry booths are wonderful places to explore opportunities, but there is something particularly special about meeting someone because you both happen to be curious about the same scientific direction.
 
 If I remember correctly, it was on my 26th birthday, during ICASSP, that Alkis mentioned there might be an internship opportunity at Sony.
+
+<figure>
+  <img src="../birthday-barcelona.jpg" alt="Celebrating my birthday in Barcelona" width="420" loading="lazy">
+  <figcaption>May 2026 · Turning 26 in Barcelona.</figcaption>
+</figure>
 
 I genuinely thought he was just being nice.
 
@@ -97,13 +108,33 @@ First, to Sydney for [Interspeech](https://interspeech2026.org/en-AU), and barel
 
 Sydney was also where I presented my very first scientific poster. I believe I managed about two hours of sleep the night before out of sheer excitement. Thankfully, my poster session was on the first day of the conference!
 
+<figure>
+  <img src="../interspeech-poster.jpg" alt="Discussing my research poster at Interspeech" width="720" loading="lazy">
+  <figcaption>September 2026 · My first poster presentation at Interspeech in Sydney.</figcaption>
+</figure>
+
+<figure>
+  <img src="../interspeech-koala.jpg" alt="A group photograph with the koala mascot at Interspeech" width="420" loading="lazy">
+  <figcaption>September 2026 · A memorable moment at Interspeech with fellow researchers.</figcaption>
+</figure>
+
 At Sony, I took a step beyond clinical speech processing and into the world of general-purpose models.
+
+<figure>
+  <img src="../sony-tokyo.webp" alt="Sony office building in Tokyo" width="420" loading="lazy">
+  <figcaption>October 2026 · A new research chapter at Sony R&D in Tokyo.</figcaption>
+</figure>
 
 Interestingly, although the application had changed considerably, I found myself returning to familiar scientific questions, more on this soon!
 
 Moving from prediction to interaction has opened up an entirely new set of questions for me, many of which I hope to explore in 2027.
 
 December then brought me to Palermo for SLT. Looking back at the person who arrived at ICASSP without a paper and with very little idea of how scientific conferences worked, it felt particularly special to return to this community and actually be recognized by many people as a contributing researcher. I understood from first hand how important the small conferences also are, SLT was informative but also it was very human and easy to connect with people, kind of like a sleepover with quite amazing people whom you share similar curiosity in life!
+
+<figure>
+  <img src="../slt-palermo.webp" alt="Presenting my Parkinson’s disease research poster at SLT" width="420" loading="lazy">
+  <figcaption>December 2026 · Presenting our cross-lingual Parkinson’s disease research at SLT in Palermo.</figcaption>
+</figure>
 
 ## What Does It Mean To Be Away From Home?
 
