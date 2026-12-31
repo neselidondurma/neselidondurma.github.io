@@ -7,90 +7,130 @@ description: "My first full year of PhD research, from Tübingen and Barcelona t
 
 *December 31, 2026 · Tokyo, Japan*
 
-Around this time last year, I could hardly have imagined that I would be closing 2026 halfway across the world from home, doing a research internship in industry.
+Around this time last year, I could hardly have imagined that I would be closing 2026 halfway across the world from home, doing a research internship at Sony.
 
-I was six months into my PhD at IMPRS-IS. Six months might sound short in retrospect, but back then, it was literally my entire PhD. :)
+I was six months into my PhD at [IMPRS-IS](https://imprs.is.mpg.de/) and had zero results. As the only researcher at my institute working on speech, I was still finding my way into a new research topic&community. Navigating the data privacy requirements of clinical research meant spending those first months developing ideas without being able to run any experiments. With no results to show, I increasingly found myself questioning my decisions and everything felt just dark.
 
-I’d come to computer science by way of molecular medicine. What I wanted to know was whether conversational AI could help make cognitive and mental healthcare more accessible. I started with a question I thought I could get my hands around. What can we learn about someone’s cognitive abilities from their speech?
+## The first glimpse of light
 
-I was the only person at my institute working specifically on speech. While we worked through the privacy requirements for using clinical recordings, I spent months developing ideas I couldn’t yet test. With no results to show, I increasingly found myself questioning my decisions.
+After encountering the Interspeech talk of [Prof. Noerth](https://lme.tf.fau.de/persons/elmar-noeth/) and e-VoiceNet, I connected to [Paula] and had the opportunity to present my research ideas at a lab meeting at FAU. As I mentioned, I had exactly zero experimental results to show, just literature review and research ideas. Yet, the encouragement and team-spirit I received that day gave me the confidence I needed.
 
-Then I got to present my ideas at a lab meeting at FAU with Paula Andrea Pérez-Toro. I had exactly zero results to show. I still remember how much it meant to have people who knew the field get excited about the questions themselves.
+With Paula's support and the remarkable patience of my co-authors (they had to endure five different versions of the manuscript and my repeated requests for feedback), we submitted what would eventually become my first Interspeech paper asking “Can we learn something from these hierarchical scores and different cognitive tests to detect cognitive decline early on?” We found they show distinct performance pattern across hierarchy based on their task nature (open vs closed ended) and hand-crafted features are not just “good to have” but can outperform self-supervised learning embeddings sometimes.
 
-With Paula’s encouragement and the patience of my co-authors, who I believe read five versions of the manuscript and kept answering my requests for feedback, we submitted my first Interspeech paper.
+Paper: Beyond Binary: Speech Representations Across the Cognitive Score Hierarchy — Interspeech 2026
 
-Across 5,754 recordings of cognitive assessments, we found that the kind of speech task mattered. So did the question we asked of the recording. Learned speech representations generally worked better for predicting finer-grained scores. For classifying mild cognitive impairment, hand-crafted acoustic features came out ahead.
+A conference, a birthday and an unexpected opportunity
 
+Then came ICASSP 2026 in Barcelona.
 
-**Interspeech 2026** — [Beyond Binary: Speech Representations Across the Cognitive Score Hierarchy](https://www.isca-archive.org/interspeech_2026/kopar26_interspeech.html)
+Despite having no paper to present, my supervisor, Kerstin Ritter, supported me in attending the conference to get to know the research community. Coming from biomedical research, I just knew journal publications and was yet to discover what a conference of this scale looked like.
 
+After spending the first day thoroughly lost, I decided to prepare a rather ambitious, minute-by-minute schedule of the sessions and posters I wanted to attend. 
 
-## A very tedious schedule
+Tedious? Absolutely. Worth it? More than I could have anticipated.
 
-My supervisor, Kerstin Ritter, supported me in going to ICASSP in Barcelona even though I had no paper to present. It was my first scientific conference. Coming from biomedical research, I was familiar with journal submissions. I was completely unprepared for the sheer size of ICASSP.
+It was at one of those posters that I met Alkis, who would later become my mentor at Sony R&D in Tokyo.
 
-After getting thoroughly lost on day one, I sat down and made a minute-by-minute plan of the sessions and posters I wanted to see. It took ages. I found it incredibly boring.
+One thing I have come to appreciate about conferences is how naturally meaningful connections can form around a poster or waiting in line for lunch.. Industry booths are wonderful places to explore opportunities, but there is something particularly special about meeting someone because you both happen to be curious about the same scientific direction.
 
-One of those posters is where I met Alkis Koudounas, who would later become my mentor at Sony.
+If I remember correctly, it was on my 26th birthday, during ICASSP, that Alkis mentioned there might be an internship opportunity at Sony.
 
-If I remember correctly, it was on my 26th birthday when he mentioned there might be an internship opening. I genuinely thought he was just being nice. For the next couple of weeks, I did absolutely nothing about it. I was that sure I didn’t stand a chance.
+I genuinely thought he was just being nice.
 
-There’s something lovely about meeting someone at a poster. You’ve both stopped in front of the same piece of research. You already have something to talk about. In our case, that conversation eventually led to the internship I spent weeks talking myself out of applying for.
+For those familiar with impostor syndrome, you might appreciate that I spent the next couple of weeks convincing myself there was no point in applying, as I was certain I stood no chance with one paper only, and that about pathological speech.
 
-Back in Germany, I was going through a difficult time personally. At some point I thought, *Well, what do I have to lose?* And I finally applied.
+Shortly after returning to Germany, I found myself navigating a particularly challenging period in my personal life. Somewhere between all the uncertainty and a rather pragmatic "Well, what do I have to lose?", I finally submitted my application.
 
+I am very glad I did.
 
-## What was the model picking up?
+Learning to question what our models learn
 
-While I waited, I started working with multilingual Parkinson’s speech data for the first time. I wanted to know which patterns a model trained in one language could still recognise in another.
+Meanwhile, I was working on my second paper, this time for SLT 2026. It was my first experience working with multilingual speech data from people with Parkinson's disease.
 
-One result stayed with me. In a new dataset, our Parkinson’s classifiers gave similarly high probabilities of Parkinson’s to speakers with Parkinson’s disease and to speakers with dementia. How specific to Parkinson’s was the signal we had found?
+Our previous work had investigated whether speech could reveal cognitive decline. This time, I wanted to understand something more fundamental: Are the signals our models learn actually disease-specific?
 
+Investigating what survives when speech models are transferred across different data distributions (here organised in 5 scenarios, tested on 9 SSL encoders) we showed that a PD classifier can distinguish pathological speech from healthy but fails to distinguish between pathologies.
 
-**IEEE SLT 2026** — [Motor, Cognitive, or Corpus? What Survives Cross-Lingual Transfer in Speech-Based Parkinson’s Disease Detection](https://arxiv.org/abs/2608.13425)
+A model that performs well is not necessarily a model that has learned what we intended it to learn.
 
-Then Sony offered me the internship. I was beyond thrilled. I also had several weeks of paperwork ahead of me to figure out how to move temporarily to Japan as an international researcher living in Germany. I’m very grateful to the immigration office in Tübingen for making that process as smooth as possible.
+Paper: Motor, Cognitive, or Corpus? What Survives Cross-Lingual Transfer in Speech-Based Parkinson's Detection — SLT 2026
 
-That summer I got to work directly with hardware for the first time, building DIPSy, an on-device conversational agent for structured mental health interviews. It brought me back to the part of my PhD question that had drawn me to speech in the first place. What would it take to hold a useful conversation while keeping sensitive data on the device?
+When the acceptance from Sony came, I was beyond thrilled. It also marked the beginning of several weeks of paperwork and uncertainty surrounding the practicalities of temporarily relocating to Japan as an international researcher based in Germany.
 
-I learned quite a bit about licensing and copyright along the way, too. We’re preparing a demo paper, and if you’ve made it this far and have a favourite venue for a project like this, I’d love to hear from you. :)
+A very heartfelt thank you to the immigration office in Tübingen for making this process possible!
 
+Beyond prediction
 
-## Same speaker, same words, different room
+Over the summer, I also ventured into unfamiliar territory again, getting my hands on hardware to develop privacy-preserving, on-device conversational AI agents.
 
-September brought the Interspeech camera-ready, the SLT rebuttal and the ICASSP submission within a few weeks of one another.
+This brought me closer to the question that originally motivated my PhD: Can conversational AI make cognitive and mental healthcare more accessible?
 
-For the ICASSP paper, we took a recording, kept the speaker and their words exactly the same, and changed the background noise or reverberation. Could that alone change a model’s prediction about Alzheimer’s disease?
+It was my first hands-on experience with dedicated AI hardware, and I developed a newfound appreciation for the complexities of licensing, copyright and the legal considerations of building systems intended for real-world use.
 
-It could. Noise had the strongest effect, even though we’d found no significant difference in signal-to-noise ratio between the two groups in the original recordings.
+(More on this in an upcoming demo paper, for which I am still looking for a suitable venue. If you have made it this far and have any suggestions, I would genuinely appreciate them. :))
 
-This was my first time combining counterfactual experiments with mechanistic interpretability. Sam Gijsen and Alkis went through countless revisions with me to make the maths and the reasoning easier to follow. My internship with Alkis hadn’t even started yet!
+The September madness
 
+Then came September.
 
-**ICASSP 2027 · Submitted** — [Beyond Decodability: Do Acoustic Factors Drive Predictions in Speech-Based Alzheimer’s Assessment?](https://arxiv.org/abs/2610.01846)
+The Interspeech camera-ready deadline, the SLT rebuttal and the ICASSP submission somehow all found their way into the same week.
 
+Our ICASSP submission was particularly special to me. Having investigated what speech models learn and whether those signals generalise, I wanted to understand what actually drives their predictions.
 
-## On the other side of the poster
+What if we kept the speaker, their words and their cognitive condition exactly the same, but just changed the acoustics of the room?
 
-October was the month I travelled outside Europe for the first time in my life. I flew to Sydney for Interspeech. I was so excited about presenting my first poster that I slept about two hours the night before. Thank goodness my session was on the first day.
+We found that introducing background noise or reverberation could change Alzheimer's disease predictions more than 50%, even though nothing about the patient's underlying condition had changed.
 
-A week later, I was in Tokyo to start my research internship at Sony R&D. I’d gone from studying clinical speech to working on general-purpose audio-language models, and I recognised a familiar question. When a model picks up on something in a person’s voice, how can we tell whether that information actually changes what it does?
+This was my first venture into developing a more mathematically grounded methodology involving counterfactual interventions and mechanistic interpretability, and probably the paper that challenged me most so far.
 
-By December, I was presenting our Parkinson’s work at SLT in Palermo. In Barcelona I’d needed a timetable just to find my way around. Now someone else could put my poster on theirs.
+A very special thank you to Sam and Alkis, who patiently went through countless iterations of the methodology with me, helping me make it both rigorous and clearly written, which was praised by all reviewers.
 
+Mind you, my internship at Sony with Alkis had not even started, yet we had our first submission!
 
-## Home, from Tokyo
+Preprint: Beyond Decodability: Do Acoustic Factors Drive Predictions in Speech-Based Alzheimer's Assessment — Submitted to ICASSP 2027
 
-After seven years of living abroad, I thought I knew what it felt like to be away from home. It took moving to Tokyo to realise just how much Germany had become home, and how much Turkish culture (and food!) was part of my everyday life there.
+Two flights that changed my world
 
-It’s a very different experience to be somewhere you can barely understand what people are saying and often can’t even read the signs. I’ve come to cherish the warmth of so many small encounters here. I can now say *sumimasen* at an impressive speed, and I already have a list of things I’ll miss dearly when I leave.
+October was the month I travelled outside Europe for the first time in my life.
 
-In 2027, I’d like to write more about the questions behind the papers, especially the results that made me rethink what I thought I knew.
+First, to Sydney for Interspeech, and barely a week later, to Tokyo to begin my research internship at Sony R&D.
 
-Sometimes I still think I’ll wake up in Istanbul, late for high school, and discover that all of this was just a very elaborate dream.
+Sydney was also where I presented my very first scientific poster. I believe I managed about two hours of sleep the night before out of sheer excitement. Thankfully, my poster session was on the first day of the conference!
 
-Being a scientist is deeply personal to me. When I think about this year, I keep coming back to the people who took my questions seriously when I had zero results, who read draft number five, and who stopped to talk at a poster.
+At Sony, I took a step beyond clinical speech processing and into the world of general-purpose models.
 
-To my collaborators, mentors and friends, thank you. Happy New Year from Tokyo!
+Interestingly, although the application had changed considerably, I found myself returning to familiar scientific questions, more on this soon!
 
-*Serli*
+Moving from prediction to interaction has opened up an entirely new set of questions for me, many of which I hope to explore in 2027.
+
+December then brought me to Palermo for SLT. Looking back at the person who arrived at ICASSP without a paper and with very little idea of how scientific conferences worked, it felt particularly special to return to this community and actually be recognized by many people as a contributing researcher. I understood from first hand how important the small conferences also are, SLT was informative but also it was very human and easy to connect with people, kind of like a sleepover with quite amazing people whom you share similar curiosity in life!
+
+What does it mean to be away from home?
+
+After seven years of living abroad, I thought I had a fairly good understanding of what it meant to be away from home.
+
+Tokyo challenged that assumption.
+
+I realised just how much Germany had become home to me and how different it feels to navigate a country where you can barely understand the language or even read the signs around you.
+
+Yet, I have come to cherish so many of my everyday encounters here, the warmth of the people I meet, and my newly acquired ability to say “sumimasen” at an impressive frequency!
+
+I already have a growing list of things I know I will miss dearly when I return home.
+
+Looking towards 2027
+
+Looking back, I spent much of 2026 questioning what our models had actually learned, how well they would generalise to unfamiliar environments and how they would respond to uncertainty.
+
+Somewhere between Tübingen, Barcelona, Sydney, Tokyo and Palermo, I suppose I was figuring out much of the same about myself.
+
+I have shared surprisingly little of my research journey publicly this year, I somehow felt it to be showing off? In 2027, I would like to change that and step out of my comfort zone of silence. I want to write more about the questions behind my research, the experiments that did not work, the findings that surprised me and the ideas I am still trying to make sense of. 
+
+2026 was everything I could not have anticipated.
+
+Sometimes, I still have this strange feeling that I will wake up in Istanbul, running late for high school, and discover that all of this was just a very elaborate dream.
+
+There is still so much I want to learn, build and understand. And I am deeply grateful to the collaborators, mentors and friends who have accompanied me through this rather extraordinary year.
+
+Being a scientist is deeply personal to me. It is not just a job; it has become part of how I experience the world.
+
+Happy New Year from Tokyo, on my way to convenience store to buy the last forgotten items for the new year’s celebration!
