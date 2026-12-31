@@ -11,7 +11,7 @@ Around this time last year, I could hardly have imagined that I would be closing
 
 I was six months into my PhD at [IMPRS-IS](https://imprs.is.mpg.de/) and had zero results. As the only researcher at my institute working on speech, I was still finding my way into a new research topic&community. Navigating the data privacy requirements of clinical research meant spending those first months developing ideas without being able to run any experiments. With no results to show, I increasingly found myself questioning my decisions and everything felt just dark.
 
-## The first glimpse of light
+## The First Glimpse of Light
 
 After encountering the Interspeech talk of [Prof. Noerth](https://lme.tf.fau.de/persons/elmar-noeth/) and e-VoiceNet, I connected to [Paula](https://lme.tf.fau.de/persons/perez/) and had the opportunity to present my research ideas at a lab meeting at [FAU](https://lme.tf.fau.de/). As I mentioned, I had exactly zero experimental results to show, just literature review and research ideas. Yet, the encouragement and team-spirit I received that day gave me the confidence I needed.
 
@@ -19,7 +19,7 @@ With Paula's support and the remarkable patience of my co-authors (they had to e
 
 > **Paper:** [Beyond Binary: Speech Representations Across the Cognitive Score Hierarchy](https://www.isca-archive.org/interspeech_2026/kopar26_interspeech.html) — *Interspeech 2026*
 
-## A conference, a birthday and an unexpected opportunity
+## A Conference, a Birthday and An Unexpected Opportunity
 
 Then came [ICASSP 2026](https://2026.ieeeicassp.org/) in Barcelona.
 
@@ -43,7 +43,7 @@ Shortly after returning to Germany, I found myself navigating a particularly cha
 
 I am very glad I did.
 
-## Learning to question what our models learn
+## Learning to Question What Our Models Learn
 
 Meanwhile, I was working on my second paper, this time for [SLT 2026](https://attend.ieee.org/slt-2026/). It was my first experience working with multilingual speech data from people with Parkinson's disease.
 
@@ -59,7 +59,7 @@ When the acceptance from Sony came, I was beyond thrilled. It also marked the be
 
 A very heartfelt thank you to the [immigration office in Tübingen](https://www.tuebingen.de/verwaltung/dienststellen/auslaenderamt) for making this process possible!
 
-## Beyond prediction
+## Beyond Prediction
 
 Over the summer, I also ventured into unfamiliar territory again, getting my hands on hardware to develop privacy-preserving, on-device conversational AI agents.
 
@@ -69,7 +69,7 @@ It was my first hands-on experience with dedicated AI hardware, and I developed 
 
 (More on this in an upcoming demo paper, for which I am still looking for a suitable venue. If you have made it this far and have any suggestions, I would genuinely appreciate them. :))
 
-## The September madness
+## The September Madness
 
 Then came September.
 
@@ -89,7 +89,7 @@ Mind you, my internship at Sony with Alkis had not even started, yet we had our 
 
 > **Preprint:** [Beyond Decodability: Do Acoustic Factors Drive Predictions in Speech-Based Alzheimer's Assessment](https://arxiv.org/abs/2610.01846) — *Submitted to ICASSP 2027*
 
-## Two flights that changed my world
+## Two lFights That Changed My World
 
 October was the month I travelled outside Europe for the first time in my life.
 
@@ -105,7 +105,7 @@ Moving from prediction to interaction has opened up an entirely new set of quest
 
 December then brought me to Palermo for SLT. Looking back at the person who arrived at ICASSP without a paper and with very little idea of how scientific conferences worked, it felt particularly special to return to this community and actually be recognized by many people as a contributing researcher. I understood from first hand how important the small conferences also are, SLT was informative but also it was very human and easy to connect with people, kind of like a sleepover with quite amazing people whom you share similar curiosity in life!
 
-## What does it mean to be away from home?
+## What Does It Mean To Be Away From Home?
 
 After seven years of living abroad, I thought I had a fairly good understanding of what it meant to be away from home.
 
@@ -117,7 +117,7 @@ Yet, I have come to cherish so many of my everyday encounters here, the warmth o
 
 I already have a growing list of things I know I will miss dearly when I return home.
 
-## Looking towards 2027
+## Looking Towards 2027
 
 Looking back, I spent much of 2026 questioning what our models had actually learned, how well they would generalise to unfamiliar environments and how they would respond to uncertainty.
 
