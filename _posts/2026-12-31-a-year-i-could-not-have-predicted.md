@@ -89,7 +89,7 @@ Mind you, my internship at Sony with Alkis had not even started, yet we had our 
 
 > **Preprint:** [Beyond Decodability: Do Acoustic Factors Drive Predictions in Speech-Based Alzheimer's Assessment](https://arxiv.org/abs/2610.01846) — *Submitted to ICASSP 2027*
 
-## Two lFights That Changed My World
+## Two Flights That Changed My World
 
 October was the month I travelled outside Europe for the first time in my life.
 
