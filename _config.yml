@@ -1,0 +1,21 @@
+title: Serli Kopar
+author: Serli Kopar
+description: Speech and audio-language models · Interpretability · Robust AI
+email: serli.kopar@uni-tuebingen.de
+url: "https://neselidondurma.github.io"
+baseurl: ""
+theme: minima
+timezone: Asia/Tokyo
+markdown: kramdown
+header_pages:
+  - index.md
+  - research.md
+  - blog.md
+  - cv.md
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
