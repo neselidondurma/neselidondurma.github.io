@@ -31,7 +31,7 @@ Tedious? Absolutely. Worth it? More than I could have anticipated.
 
 It was at one of those posters that I met [Alkis](https://koudounasalkis.github.io/), who would later become my mentor at [Sony R&D](https://www.sony.com/en/SonyInfo/technology/) in Tokyo.
 
-One thing I have come to appreciate about conferences is how naturally meaningful connections can form around a poster or waiting in line for lunch.. Industry booths are wonderful places to explore opportunities, but there is something particularly special about meeting someone because you both happen to be curious about the same scientific direction.
+One thing I have come to appreciate about conferences is how naturally meaningful connections can form around a poster or waiting in line for lunch... Industry booths are wonderful places to explore opportunities, but there is something particularly special about meeting someone because you both happen to be curious about the same scientific direction.
 
 If I remember correctly, it was on my 26th birthday, during ICASSP, that Alkis mentioned there might be an internship opportunity at Sony.
 
